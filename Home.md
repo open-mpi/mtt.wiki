@@ -2,7 +2,7 @@ Welcome to the MPI Testing Tool
 =====
 
 These Wiki pages provide content relevant to the Python MTT Client and Server infrastructure.
-See https://open-mpi.github.io/mtt/ for more up to date information about the Python MTT Client.
+See https://open-mpi.github.io/mtt/ for more information about the Python MTT Client.
 
 See https://github.com/open-mpi/mtt-legacy for documentation related to the legacy Perl MTT infrastructure.
 
