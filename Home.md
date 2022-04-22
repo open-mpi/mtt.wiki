@@ -1,7 +1,10 @@
 Welcome to the MPI Testing Tool
 =====
-**NOTE MOST OF THE CONTENT OF THESE WIKI PAGES REFERS TO THE LEGACY PERL CLIENT, NOT TO THE PYTHON CLIENT AND SUPPORT CODE IN THIS REPOSITORY.**
-**See https://open-mpi.github.io/mtt/ for more up to date information about the Python MTT Client.**
+
+These Wiki pages provide content relevant to the Python MTT Client and Server infrastructure.
+See https://open-mpi.github.io/mtt/ for more up to date information about the Python MTT Client.
+
+See https://github.com/open-mpi/mtt-legacy for documentation related to the legacy Perl MTT infrastructure.
 
 ----
 The MPI Testing Tool (MTT) is an infrastructure to test an MPI implementation.  It is an open project that can be used with any MPI implementation, although it was initially developed by the Open MPI community for automated regression and performance testing.
