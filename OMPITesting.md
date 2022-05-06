@@ -1,6 +1,10 @@
 Setup for Open MPI Core Members to use MTT for OMPI Testing
 =====
 
+Note this wiki has references to the legacy perl MTT but is still relevant, in parts, to the python based MTT client.
+=====
+
+
 The MTT is currently under active development, but is it also being used for testing of the Open MPI project.  Here are the steps that Open MPI core organizations can do to use MTT for OMPI testing:
 
  1. Apply for an MTT username/password.  This is used to submit testing results back to the central database; no results will be accepted without it.  Usernames are given out on an organizational basis; for example, typical usernames are "hlrs", "iu", "cisco", "sun", etc.  Send a mail to [the MTT users mailing list](http://www.open-mpi.org/mailman/listinfo.cgi/mtt-users) requesting an account.
