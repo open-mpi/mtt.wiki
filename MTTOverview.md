@@ -1,6 +1,9 @@
 MTT Overview
 =====
 
+Note this wiki has references to the legacy perl MTT but is still relevant, in parts, to the python based MTT client.
+
+=====
 MTT is mainly an engine that drives several phases of operation.  Each phase performs a distinct set of operations, and is designed to be logically indpenedent of other phases.  Each phase has Perl plugins to perform the majority of the work; the MTT client mainly provides the infrastructure, frameworks, and backing data store for the plugins to interact with each other.
 
 The phases are:
