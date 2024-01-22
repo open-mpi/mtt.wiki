@@ -94,6 +94,17 @@ There is a script that archives all of the partition tables created, and this sh
 ```
 server/sql/support/create-partitions.sh
 ```
+SQL Timeouts - things to try
+-----
+
+Even with regular maintenance, we sometime observe SQL query timeout issues - which show up as slow MTT Reporter response to queries and SQL timeout messages being displayed in the browser.  One source of these problems is hung queries.  To delete these queries log in to the aws MTT frontend as mpiteam.
+
+```
+psql-ompi
+ompidb=> select * from pg_stat_activity WHERE username = 'mtt';
+ompidb=> select pg_teriminate_backend(pid of hung query)
+```
+
 HTTP Maintenance
 -----
 
