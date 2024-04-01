@@ -102,7 +102,7 @@ Even with regular maintenance, we sometime observe SQL query timeout issues - wh
 ```
 psql-ompi
 ompidb=> select * from pg_stat_activity WHERE username = 'mtt';
-ompidb=> select pg_teriminate_backend(pid of hung query)
+ompidb=> select pg_terminate_backend(pid of hung query)
 ```
 
 HTTP Maintenance
