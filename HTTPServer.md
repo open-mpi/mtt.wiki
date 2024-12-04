@@ -79,6 +79,8 @@ Create a virtual host configuration in Apache2 for the MTT Reporter server.
 
 </VirtualHost>
 ```
+ Note that APACHE_LOG_DIR may be set in /etc/apache2/envvars.
+
  4. Start up the server and enable it to start on reboot.
 ```
 $ systemctl start apache2      (or httpd)
