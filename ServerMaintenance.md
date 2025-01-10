@@ -72,7 +72,7 @@ To keep the database running at its best some nightly maintenance is required.
 
 ### Yearly Maintenance
 
-This is a summary of the detailed version from the repository. When doing this maintenance please consult the [README](https://github.com/jsquyres/mtt-test/blob/master/trunk/server/sql/support/README).
+This is a summary of the detailed version from the repository. When doing this maintenance please consult the [README](https://github.com/open-mpi/mtt/blob/master/server/sql/support/README).
 
 Since we use partition tables based on the date, we need to make sure we have the correct date range of tables in the database for the year and month of submission. We have created a series of scripts to help make this process easier. Every December we create the tables for the up-coming year using the following process.
 ```
